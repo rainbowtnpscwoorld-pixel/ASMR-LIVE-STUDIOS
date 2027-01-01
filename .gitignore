@@ -1,0 +1,8 @@
+.gradle/
+.idea/
+local.properties
+**/build/
+app/release-key.jks
+*.jks
+*.keystore
+.DS_Store
